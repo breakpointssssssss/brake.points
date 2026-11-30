@@ -3,6 +3,24 @@
     padding: 0;
     box-sizing: border-box;
 }
+:root {
+    --main-color: #6c5ce7;
+    --accent-color: #ffbf24;
+    --text-color: #212529;
+    --bg-color: #ffffff;
+}
+
+header {
+    background: var(--main-color);
+}
+
+.btn {
+    background: var(--main-color);
+    color: var(--bg-color);
+}
+
+
+
 h1{
     text-align: center;
     margin-top: 20px;
@@ -11,11 +29,11 @@ h1{
 body {
     background-image: url("./sachiro/img/black.png");
     background-size: cover;
-    background-position: center;
+    /* background-position: center;
     background-repeat: no-repeat;
     background-attachment: fixed;
     min-height: 100vh;
-    margin: 0;
+    margin: 0; */
 }
 header {
     display: flex;
@@ -122,9 +140,8 @@ contact {
     border: 2px solid #007bff;
     border-radius: 15px;
 }
-* {
-    box-sizing: border-box;
-}
+
+
 
 @media (max-width: 768px) {
 
@@ -217,10 +234,6 @@ contact {
     margin-bottom: 15px;
 }
 
-.zone-card {
-    overflow: hidden;
-    transition: 0.3s;
-}
 
 .zone-card:hover {
     transform: translateY(-8px);
@@ -273,7 +286,7 @@ body {
     color: white;
 }
 
-/* Games Section */
+
 .games-section {
     width: 100%;
     min-height: 100vh;
@@ -325,7 +338,7 @@ body {
     left: 0;
     width: 100%;
     text-align: center;
-    z-index: 2;
+   
 }
 
 .game-card h3 {
@@ -352,6 +365,7 @@ body {
     border: 2px solid #087cff;
     border-radius: 12px;
 }
+
 .feri1 {
     font-size: 20px;
     color: #2E81FE;
@@ -363,3 +377,29 @@ img {
     height: auto;
     height: 400px;
 }
+@font-face {
+    font-family: 'CustomFont';
+    src: url('./sachiro/fonts/BBH_Bogle\,Playfair_Display\,Redaction_35/') format('truetype');
+}
+
+@font-face {
+    font-family: 'CustomFont';
+    src: url('./sachiro/fonts/qqartuliii/bpg-web-002-caps-86219167.ttf') format('truetype');
+}
+.btn {
+    font-family: 'CustomFont', sans-serif;
+    font-size: 16px;
+    background-color: #6c5ce7;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 8px;
+    margin: 2rem auto;
+  padding: 1rem 2rem;
+  transition: all 1s;
+  transform: rotate(360deg);
+}
+/* .btn:hover {
+    background-color: #5a4bcf;
+    transform: rotate(0deg);
+} */
