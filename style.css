@@ -1,8 +1,11 @@
+/* ყველა ელემენტს ვზრუნველობთ ერთნაირ ინტერვალს და საზომებს */
 *{
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
+
+/* ფერის საერთო ცვლადები; მათ შეცვლა მთელ საიტზე ერთიან ცვლილებას აკეთებს */
 :root {
     --main-color: #6c5ce7;
     --accent-color: #ffbf24;
@@ -10,31 +13,33 @@
     --bg-color: #ffffff;
 }
 
+/* საიტის ზედა ნაწილი და მისში გამოყენებული მთავარი ფერი */
 header {
     background: var(--main-color);
 }
 
+/* ძირითადი ღილაკის ფერები */
 .btn {
     background: var(--main-color);
     color: var(--bg-color);
 }
 
 
-
+/* h1-ს ცენტრალური განლაგება და ზემოდან დაშორება */
 h1{
     text-align: center;
     margin-top: 20px;
-    color: white;
+    color: var(--bg-color);
 }
+
+/* მთლიანი გვერდის უკანა ფონი */
 body {
-    background-image: url("./sachiro/img/black.png");
-    background-size: cover;
-    /* background-position: center;
-    background-repeat: no-repeat;
-    background-attachment: fixed;
-    min-height: 100vh;
-    margin: 0; */
+    background: #000;
+    color: var(--bg-color);
+    font-family: 'GeorgianFont', 'Segoe UI', sans-serif;
 }
+
+/* header-ს ელემენტების ჰორიზონტალურად განაწილება */
 header {
     display: flex;
     justify-content: space-between;
@@ -42,40 +47,48 @@ header {
     padding: 20px 50px;
 }
 
+/* ლოგოს მთავარი სათაურის ზომა და ფერი */
 h1 {
-    color: white;
+    color:var(--bg-color);
     font-size: 30px;
 }
 
+/* ნავიგაციის ბმულები: თეთრი ტექსტი, ქვედა ხაზის გარეშე */
 nav a {
-    color: white;
+    color: var(--bg-color);
     text-decoration: none;
     margin-left: 25px;
     font-size: 16px;
 }
 
+/* მაუსის გადატარებისას ბმულის ფერის შეცვლა */
 nav a:hover {
     color: #00aaff;
 }
 
+/* მთავარი კონტენტის ცენტრირება და მაღალი დაშორება */
 main {
     text-align: center;
     margin-top: 180px;
-    color: white;
+    color: var(--bg-color);
 }
 
+/* მთავარი ბანერის სათაურის ზომა */
 main h2 {
     font-size: 55px;
 }
 
+/* მთავარი ბანერის აღწერის ტექსტის ზომა */
 main p {
     font-size: 20px;
 }
+
+/* ბმულის ვიზუალი: დაშორებები, ფერი, მომრგვალებული კუთხეები */
 .btn {
     display: inline-block;
     margin-top: 25px;
     padding: 15px 35px;
-    color: white;
+    color:var(--bg-color);
     background-color: #007bff;
     text-decoration: none;
     border-radius: 8px;
@@ -83,19 +96,24 @@ main p {
     
 }
 
+/* ღილაკის ფერი მაუსის გადატარების დროს */
 .btn:hover {
     background-color: #0055aa;
 }
+
+/* თამაშების განყოფილების ცენტრირება */
 .games {
     text-align: center;
     margin-top: 100px;
-    color: white;
+    color: var(--bg-color);
 }
 
+/* თამაშების განყოფილების სათაურის ზომა */
 .games h2 {
     font-size: 45px;
 }
 
+/* თამაშების ბარათების Flexbox განლაგება ერთ მწკრივში ან ავტომატურ გადატანაში */
 .game-container {
     display: flex;
     justify-content: center;
@@ -104,9 +122,10 @@ main p {
     margin-top: 50px;
 }
 
+/* თამაშის ბარათის ზომა, ფონი, საზღვარი და ანიმაციის გადასვლა */
 .game-card {
     background-color: rgba(0, 0, 0, 0.8);
-    color: white;
+    color: var(--bg-color);
     width: 220px;
     padding: 30px 15px;
     border-radius: 15px;
@@ -114,24 +133,30 @@ main p {
     transition: 0.3s;
 }
 
+/* ბარათის აწევა და ფონის ცვლილება მაუსის გადატარებისას */
 .game-card:hover {
     transform: translateY(-10px);
     background-color: #003366;
 }
 
+/* თამაშის ბარათის სათაურის ზომა */
 .game-card h3 {
     font-size: 20px;
 }
-contact {
+
+/* კონტაქტის განყოფილების წინა განლაგება */
+.contact {
     text-align: center;
     margin-top: 100px;
-    color: white;
+    color: var(--bg-color);
 }
 
+/* კონტაქტის განყოფილების სათაური */
 .contact h2 {
     font-size: 45px;
 }
 
+/* კონტაქტის ტექსტების მომრგვალებული შავი ბლოკი */
 .contact-box {
     background-color: rgba(0, 0, 0, 0.8);
     width: 350px;
@@ -142,19 +167,22 @@ contact {
 }
 
 
-
+/* ეკრანის ვიწრო ვერსიაში საერთო ელემენტების მოქნილი განლაგება */
 @media (max-width: 768px) {
 
+    /* მობილურ ეკრანზე header-ს ელემენტები ცალ-ცალკე სვეტად */
     header {
         flex-direction: column;
         padding: 20px 10px;
         gap: 20px;
     }
 
+    /* მობილურში header-ს სათაურის ზომის შემცირება */
     header h1 {
         font-size: 25px;
     }
 
+    /* ნავიგაციის ბმულების კოლონად ან მწკრივად მოქნილი გადაადგილება */
     nav {
         display: flex;
         flex-wrap: wrap;
@@ -162,48 +190,59 @@ contact {
         gap: 15px;
     }
 
+    /* მობილურ ნავიგაციაში ბმულების ერთმანეთთან ახლოს განთავსება */
     nav a {
         margin-left: 0;
         font-size: 13px;
     }
 
+    /* მობილურში მთავარი კონტენტის დაშორების შემცირება */
     main {
         margin-top: 100px;
         padding: 15px;
     }
 
+    /* მობილურში მთავარი სათაურის ზომის შემცირება */
     main h2 {
         font-size: 32px;
     }
 
+    /* თამაშების ბარათები მობილურზე ვერტიკალურად */
     .game-container {
         flex-direction: column;
         align-items: center;
     }
 
+    /* ბარათის სიგანის გაფართოება მობილურ ეკრანის მიხედვით */
     .game-card {
         width: 90%;
         max-width: 350px;
     }
 
+    /* კონტაქტის ბლოკის სიგანის შემცირება მობილურზე */
     .contact-box {
         width: 90%;
     }
 
+    /* მობილურზე ფონური სურათი არ იბრუნებს სქროლვისას */
     body {
         background-attachment: scroll;
     }
 }
+
+/* ზონების განყოფილების ცენტრში განლაგება */
 .zones {
     text-align: center;
-    color: white;
+    color: var(--bg-color);
     padding: 50px 20px;
 }
 
+/* ზონების განყოფილების სათაურის ზომა */
 .zones h2 {
     font-size: 35px;
 }
 
+/* ზონის ბარათების ცენტრში მოქნილი განლაგება */
 .zone-container {
     display: flex;
     justify-content: center;
@@ -212,20 +251,24 @@ contact {
     margin-top: 35px;
 }
 
+/* თითოეული ზონის ბარათის ზომა, ფონი და საზღვარი */
 .zone-card {
     width: 250px;
     padding: 35px 15px;
     background-color: rgba(0, 0, 0, 0.85);
     border: 2px solid #007bff;
     border-radius: 15px;
-    color: white;
+    color: var(--bg-color);
 }
 
+/* ზონის ბარათის ეფექტი მაუსის გადატარებისას */
 .zone-card:hover {
     background-color: #003366;
     transform: translateY(-8px);
     transition: 0.3s;
 }
+
+/* ბარათის სურათი სწორად მოერგოს ჩარჩოს ზომას */
 .zone-card img {
     width: 100%;
     height: 170px;
@@ -235,23 +278,28 @@ contact {
 }
 
 
+/* მაუსის გადატარებისას ბარათის მცირე აწევა */
 .zone-card:hover {
     transform: translateY(-8px);
 }
+
+/* გვერდის „ჩვენს შესახებ" შავი სექცია */
 .about {
     background-color: #111;
-    color: white;
+    color: var(--bg-color);
     text-align: center;
     padding: 80px 20px;
     min-height: 500px;
 }
 
+/* „ჩვენს შესახებ" გვერდის მთავარი სათაურის ფერი და ზომა */
 .about h1 {
-    color: red;
+    color: var(--bg-color);
     font-size: 45px;
     margin-bottom: 40px;
 }
 
+/* აღწერილობის ბლოკის მაქსიმალური სიგანე და შიდა დაშორება */
 .about-content {
     background-color: #222;
     padding: 40px;
@@ -260,33 +308,31 @@ contact {
     border-radius: 15px;
 }
 
+/* აღწერილობის ქვესათაურის ფერი და ზომა */
 .about-content h2 {
-    color: white;
+    color: var(--bg-color);
     font-size: 28px;
 }
 
+/* აღწერილობის ტექსტის readability გაუმჯობესება */
 .about-content p {
     color: #ccc;
     font-size: 18px;
     line-height: 1.7;
 }
 
+/* About გვერდზე მთავარი ღილაკის სტილი */
 .about-content a {
     display: inline-block;
-    background-color: red;
-    color: white;
+    background-color: #6c5ce7;
+    color:var(--bg-color);
     padding: 12px 25px;
     text-decoration: none;
     margin-top: 20px;
     border-radius: 8px;
 }
 
-body {
-    background: #000;
-    color: white;
-}
-
-
+/* games გვერდის სათაურისა და ბარათების ძირითადი ჩარჩო */
 .games-section {
     width: 100%;
     min-height: 100vh;
@@ -295,18 +341,21 @@ body {
     background: #000;
 }
 
+/* games განყოფილების სათაურის ზომა */
 .games-section h1 {
     font-size: 30px;
     margin-bottom: 2px;
-    color: white;
+    color: var(--bg-color);
 }
 
+/* games განყოფილების აღწერის ტექსტის ზომა */
 .games-section p {
     font-size: 13px;
     margin-bottom: 32px;
-    color: white;
+    color: var(--bg-color);
 }
 
+/* games ბარათების ცენტრში განთავსება და დაშორება */
 .games-container {
     display: flex;
     justify-content: center;
@@ -315,15 +364,19 @@ body {
     width: 100%;
     padding: 0 20px;
 }
+
+/* ინდივიდუალური თამაშის ბარათის ფიქსირებული სიგანე და სიმაღლე */
 .game-card {
     position: relative;
-    flex: 0 0 143px;
+    flex: 0 0 220px;
     height: 500px;
     border: 2px solid #087cff;
     border-radius: 12px;
     background: #111;
+    overflow: hidden;
 }
 
+/* ბარათის სურათი მთლიანად ივსებს ბარათის შიგნით */
 .game-card img {
     width: 100%;
     height: 100%;
@@ -332,6 +385,7 @@ body {
 }
 
 
+/* ბარათის სათაური და აღწერა ბარათის ქვედა ნაწილზეა მდებარეობს */
 .game-card h3,
 .game-card p {
     position: absolute;
@@ -341,16 +395,19 @@ body {
    
 }
 
+/* სათაურის პოზიცია ბარათის ქვედა ნაწილში */
 .game-card h3 {
     bottom: 45px;
     font-size: 18px;
 }
 
+/* აღწერის პოზიცია და ზომა ბარათის ქვედა ნაწილში */
 .game-card p {
     bottom: 15px;
     font-size: 14px;
 }
 
+/* რუკის სექცია და შავი ფონი */
 .map-section {
     width: 100%;
     padding: 60px 8%;
@@ -359,6 +416,7 @@ body {
 }
 
 
+/* რუკის iframe რჩება სრულ სიგანეში და მომრგვალებულია */
 .map-section iframe {
     width: 100%;
     height: 400px;
@@ -366,40 +424,56 @@ body {
     border-radius: 12px;
 }
 
+/* დამატებითი ტექსტის ფერი და ზომა */
 .feri1 {
     font-size: 20px;
     color: #2E81FE;
     margin-top: 10px;
 }
 
-img {
-    max-width: 100%;
-    height: auto;
-    height: 400px;
-}
+/* Georgian ფონტის დაკავშირება */
 @font-face {
-    font-family: 'CustomFont';
-    src: url('./sachiro/fonts/BBH_Bogle\,Playfair_Display\,Redaction_35/') format('truetype');
+    font-family: 'GeorgianFont';
+    src: url('./sachiro/fonts/qqartuliii/bpg-web-002-caps-86219167.ttf') format('truetype');
+    font-display: swap;
 }
 
-@font-face {
-    font-family: 'CustomFont';
-    src: url('./sachiro/fonts/qqartuliii/bpg-web-002-caps-86219167.ttf') format('truetype');
-}
+/* ღილაკის სტილი და ანიმაცია */
 .btn {
-    font-family: 'CustomFont', sans-serif;
+    font-family: 'GeorgianFont', 'Segoe UI', sans-serif;
     font-size: 16px;
     background-color: #6c5ce7;
-    color: white;
-    padding: 12px 25px;
+    color: var(--bg-color);
     text-decoration: none;
     border-radius: 8px;
     margin: 2rem auto;
-  padding: 1rem 2rem;
-  transition: all 1s;
-  transform: rotate(360deg);
+    padding: 1rem 2rem;
+    transition: background-color 0.3s, transform 0.3s;
 }
-/* .btn:hover {
+
+.btn:hover {
     background-color: #5a4bcf;
-    transform: rotate(0deg);
-} */
+    transform: translateY(-2px);
+}
+
+/* Bootstrap carousel-ის საერთო ზომა და ჩარჩო */
+ #carouselExampleFade {
+    max-width: 1000px;
+    margin: 50px auto;
+    overflow: hidden;
+    border-radius: 20px;
+}
+
+/* carousel-ის ყველა სურათი ერთი სიმაღლისაა და crop არის ხვდება */
+#carouselExampleFade .carousel-item img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+}
+.ftr {
+    display: flex;
+    justify-content:left ;
+    text-align: left;
+    margin-top: 50px;
+    color: var(--bg-color);
+}
